@@ -478,29 +478,34 @@ function initForm() {
     btn.disabled = true;
     btnLabel.textContent = msgs.sending;
 
-    // Chưa có dịch vụ nhận form (TODO: Web3Forms / Formspree / API riêng). Không giả vờ đã gửi: mở ứng dụng email của khách
-    // với thư soạn sẵn gửi tới hộp thư OneSpeedy (data-to); trang báo rõ khách cần bấm Gửi trong email.
-    const mail = JSON.parse(form.dataset.mail ?? '{}');
-    const data = new FormData(form);
-    const val = (k: string) => String(data.get(k) ?? '').trim();
-    const services = data.getAll('services').map(String).join(', ');
-    const line = (label: string, value: string) => (value ? [`${label}: ${value}`] : []);
-    const lines = [
-      ...line(mail.labels?.name ?? 'Name', val('name')),
-      ...line(mail.labels?.email ?? 'Email', val('email')),
-      ...line(mail.labels?.phone ?? 'Phone', val('phone')),
-      ...line(mail.labels?.company ?? 'Company', val('company')),
-      ...line(mail.labels?.services ?? 'Interested in', services),
-      '',
-      val('message'),
-    ];
-    const subject = String(mail.subject ?? '').replace('{name}', val('name'));
-    window.location.href = `mailto:${form.dataset.to ?? ''}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lines.join('\n'))}`;
-    await new Promise((r) => setTimeout(r, 300));
-
-    form.classList.add('is-sent');
+    // Gửi về SEO Ops (POST /seo/contact, cùng tên miền: đường hầm đưa /seo* về SEO Ops), SEO Ops gửi thư tới contact@onespeedy.com.
+    // Chỉ báo "đã gửi" khi máy nhận thật; lỗi thì nói rõ và chỉ địa chỉ email để khách tự viết.
+    const errBox = form.querySelector<HTMLElement>('[data-form-error]');
+    if (errBox) errBox.hidden = true;
+    const data = new URLSearchParams();
+    new FormData(form).forEach((value, key) => data.append(key, String(value)));
+    data.set('lang', form.dataset.lang === 'en' ? 'en' : 'vi');
+    data.set('page', location.pathname);
+    let ok = false;
+    let status = 0;
+    try {
+      const res = await fetch('/seo/contact', { method: 'POST', body: data, headers: { accept: 'application/json' } });
+      status = res.status;
+      ok = res.ok && Boolean((await res.json().catch(() => ({})))?.ok);
+    } catch {
+      ok = false;
+    }
     btn.disabled = false;
     btnLabel.textContent = original;
+    if (!ok) {
+      if (errBox) {
+        errBox.textContent = status === 429 ? msgs.tooMany : msgs.sendError;
+        errBox.hidden = false;
+      }
+      return;
+    }
+
+    form.classList.add('is-sent');
     const tick = form.querySelector<SVGPathElement>('[data-tick]');
     if (tick && !reduced) gsap.fromTo(tick, { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 0.9, ease: 'power2.out', delay: 0.2 });
   });
