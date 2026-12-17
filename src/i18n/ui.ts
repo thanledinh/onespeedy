@@ -490,7 +490,7 @@ const vi = {
     lead: 'Bắt đầu bằng một lượt quét miễn phí và 14 ngày dùng thử. Trả theo tháng, hoặc trả theo năm để giảm 20%.',
     monthly: 'Theo tháng',
     yearly: 'Theo năm · giảm 20%',
-    limitLabels: ['Từ khoá theo dõi', 'Đối thủ theo dõi', 'Trang quét mỗi lần', 'Câu hỏi đo trên AI', 'Trang đo tốc độ', 'Quét nhanh đối thủ'],
+    limitLabels: ['Số website', 'Từ khoá đo mỗi tuần', 'Đối thủ theo dõi', 'Trang quét mỗi lần', 'Câu hỏi đo trên AI', 'Trang đo tốc độ', 'Xem đối thủ đổi giá, đăng trang'],
     plans: [
       {
         id: 'starter',
@@ -505,7 +505,7 @@ const vi = {
         badge: '',
         cta: 'Quét web miễn phí',
         featured: false,
-        limits: ['20', '2', '300', '15', '10', '4 giờ/lần'],
+        limits: ['3', '200', '5', '2.000', '15', '10', '4 giờ/lần'],
         list: [],
       },
       {
@@ -521,7 +521,7 @@ const vi = {
         badge: 'Nên chọn',
         cta: 'Quét web miễn phí',
         featured: true,
-        limits: ['50', '5', '1.500', '40', '30', '1 giờ/lần'],
+        limits: ['10', '500', '10', '5.000', '40', '30', '1 giờ/lần'],
         list: [],
       },
       {
@@ -537,7 +537,7 @@ const vi = {
         badge: '',
         cta: 'Quét web miễn phí',
         featured: false,
-        limits: ['200', '10', '5.000', '100', '100', '30 phút/lần'],
+        limits: ['30', '1.500', '25', '20.000', '100', '100', '30 phút/lần'],
         list: [],
       },
       {
@@ -558,7 +558,20 @@ const vi = {
       },
     ],
     includedTitle: 'Gói nào cũng có',
-    included: ['Quét toàn bộ web, chỉ rõ chỗ cần sửa', 'Đo thứ hạng mỗi tuần', 'Báo khi đối thủ đổi giá hay đăng trang mới', 'Lượt nhấp từ Google theo dịch vụ (cần Search Console)', 'Báo cáo tháng ngắn gọn', 'Dùng thử miễn phí 14 ngày'],
+    included: [
+      'Kiểm tra toàn bộ web, chấm điểm, chia việc sửa theo người làm',
+      'Giám sát web: báo ngay khi trang chính, sitemap hay robots.txt hỏng',
+      'Thứ hạng Google mỗi tuần, kèm Google AI Overviews',
+      'Bản đồ thứ hạng Google Maps trong khu vực của bạn',
+      'Xem các AI có nhắc tới doanh nghiệp của bạn không',
+      'Báo khi đối thủ đổi giá hay đăng trang mới, xem backlink của đối thủ',
+      'Lượt nhấp từ Google theo dịch vụ, gợi ý từ khoá mới (cần Search Console)',
+      'Tốc độ trang trên điện thoại và máy tính, kèm số đo từ khách thật',
+      'Việc cần làm mỗi tuần, AI viết sẵn bản sửa, đo kết quả sau khi sửa',
+      'Chế độ Chủ doanh nghiệp: tóm tắt mỗi tuần, bấm duyệt, báo cáo tháng',
+      'Không giới hạn người dùng, báo tin qua Telegram, đăng nhập hai lớp',
+      'Dùng thử miễn phí 14 ngày',
+    ],
     note: 'Giá tính bằng đô la Mỹ.',
     quoteTitle: 'Cần làm web, CMS hay Analytics?',
     quoteText: 'Phần này báo giá theo từng dự án, sau một cuộc gọi ngắn.',
@@ -570,7 +583,7 @@ const vi = {
       { q: 'Trả theo năm là thế nào?', a: 'Bạn trả trước 12 tháng và tiết kiệm 20% so với trả theo tháng.' },
       { q: 'Từ khoá theo dõi là gì?', a: 'Là cụm từ khách gõ trên Google mà SEO Ops kiểm tra mỗi tuần, ví dụ "nha khoa quận 3". Mỗi gói giới hạn số từ khoá theo dõi cùng lúc.' },
       { q: 'Gói Done-for-you gồm những gì?', a: 'Mọi thứ của gói Pro, cộng đội của chúng tôi làm việc SEO giùm bạn mỗi tháng. Ký tối thiểu 3 tháng.' },
-      { q: 'Bảng điều khiển bằng tiếng gì?', a: 'Hiện bảng điều khiển SEO Ops bằng tiếng Việt. Trang quét thử có cả tiếng Anh và tiếng Việt.' },
+      { q: 'Bảng điều khiển bằng tiếng gì?', a: 'Bảng điều khiển SEO Ops có cả tiếng Việt và tiếng Anh, đổi lúc nào cũng được. Trang quét thử cũng có hai thứ tiếng.' },
     ],
   },
   expressPage: {
@@ -1096,7 +1109,7 @@ const en: typeof vi = {
     lead: 'Start with a free scan and a 14-day free trial. Pay monthly, or pay for a year and save 20%.',
     monthly: 'Monthly',
     yearly: 'Yearly · save 20%',
-    limitLabels: ['Tracked keywords', 'Competitors watched', 'Pages crawled per scan', 'AI search questions tracked', 'Pages speed-tested', 'Competitor check'],
+    limitLabels: ['Websites', 'Keywords tracked weekly', 'Competitors watched', 'Pages crawled per scan', 'AI search questions tracked', 'Pages speed-tested', 'Competitor price and page check'],
     plans: [
       {
         id: 'starter',
@@ -1111,7 +1124,7 @@ const en: typeof vi = {
         badge: '',
         cta: 'Start with a free scan',
         featured: false,
-        limits: ['20', '2', '300', '15', '10', 'every 4 hours'],
+        limits: ['3', '200', '5', '2,000', '15', '10', 'every 4 hours'],
         list: [],
       },
       {
@@ -1127,7 +1140,7 @@ const en: typeof vi = {
         badge: 'Recommended',
         cta: 'Start with a free scan',
         featured: true,
-        limits: ['50', '5', '1,500', '40', '30', 'every hour'],
+        limits: ['10', '500', '10', '5,000', '40', '30', 'every hour'],
         list: [],
       },
       {
@@ -1143,7 +1156,7 @@ const en: typeof vi = {
         badge: '',
         cta: 'Start with a free scan',
         featured: false,
-        limits: ['200', '10', '5,000', '100', '100', 'every 30 minutes'],
+        limits: ['30', '1,500', '25', '20,000', '100', '100', 'every 30 minutes'],
         list: [],
       },
       {
@@ -1164,7 +1177,20 @@ const en: typeof vi = {
       },
     ],
     includedTitle: 'Every plan includes',
-    included: ['A full-site crawl with what to fix', 'Rankings measured every week', 'Alerts when competitors change prices or publish pages', 'Google clicks by service (with Search Console)', 'A short monthly report', '14-day free trial'],
+    included: [
+      'Full-site audit with a health score and fixes sorted by who does them',
+      'Site monitoring: alerts when key pages, the sitemap or robots.txt break',
+      'Google rankings every week, plus Google AI Overviews',
+      'A Google Maps ranking map of your area',
+      'Checks whether AI assistants mention your business',
+      'Alerts when competitors change prices or publish pages, plus their backlinks',
+      'Google clicks by service and new keyword ideas (with Search Console)',
+      'Page speed on phone and desktop, plus real-visitor numbers',
+      'A weekly to-do list with AI-written fixes, and results measured after each fix',
+      'Owner mode: a weekly summary, one-click approvals, a monthly report',
+      'Unlimited users, Telegram alerts, two-step login',
+      '14-day free trial',
+    ],
     note: 'Prices in US dollars.',
     quoteTitle: 'Need a website, a CMS or analytics?',
     quoteText: 'We quote these per project, after a short call.',
@@ -1176,7 +1202,7 @@ const en: typeof vi = {
       { q: 'How does yearly billing work?', a: 'You pay for 12 months up front and save 20% compared with paying monthly.' },
       { q: 'What is a tracked keyword?', a: 'A search phrase SEO Ops checks on Google every week, like "dentist in Austin". Each plan sets how many you track at once.' },
       { q: 'What does Done-for-you include?', a: 'Everything in Pro, and our team does the SEO work for you each month. It starts with a 3-month minimum.' },
-      { q: 'What language is the dashboard in?', a: 'The free scan and these pages are in English. The SEO Ops dashboard is currently in Vietnamese.' },
+      { q: 'What language is the dashboard in?', a: 'The SEO Ops dashboard is in English and Vietnamese, and you can switch at any time. The free scan is in both languages too.' },
     ],
   },
   expressPage: {
