@@ -14,7 +14,7 @@ const links: { href: string; label: string; key?: PageKey }[] = [
   { href: path(lang, 'services'), label: t.nav.services, key: 'services' },
   { href: seoOps[lang], label: t.nav.seoOps },
   { href: path(lang, 'pricing'), label: t.nav.pricing, key: 'pricing' },
-  ...(['work', 'about', 'contact'] as PageKey[]).map((k) => ({ href: path(lang, k), label: t.nav[k], key: k })),
+  ...(['work', 'contact'] as PageKey[]).map((k) => ({ href: path(lang, k), label: t.nav[k], key: k })),
 ];
 const bookHref = contact.booking || path(lang, 'contact');
 const other: Lang = lang === 'vi' ? 'en' : 'vi';

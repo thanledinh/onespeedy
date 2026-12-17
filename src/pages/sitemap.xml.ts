@@ -4,7 +4,7 @@ import { legalDocs, legalPath } from '../i18n/legal';
 
 // Sitemap cho Google: mọi trang song ngữ của web OneSpeedy, cộng trang SEO Ops (/seo, /en/seo) do máy chủ SEO Ops
 // phục vụ trên cùng tên miền. Express (chỉ tiếng Việt, đang ẩn) không có ở đây. Sửa nội dung trang thì đổi LASTMOD.
-const PAGES: PageKey[] = ['home', 'services', 'pricing', 'work', 'about', 'contact'];
+const PAGES: PageKey[] = ['home', 'services', 'pricing', 'work', 'contact'];
 const LASTMOD = '2026-11-17';
 
 export const GET: APIRoute = ({ site }) => {

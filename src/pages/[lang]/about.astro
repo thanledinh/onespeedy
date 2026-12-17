@@ -6,8 +6,10 @@ import Btn from '../../components/Btn.astro';
 import ServiceIcon from '../../components/ServiceIcon.astro';
 import { useT, contact, path, seoOps, type Lang } from '../../i18n/ui';
 
+// Trang đang ẩn (17/12/2026, chủ yêu cầu): không dựng bản nào, địa chỉ /vi/about và /en/about trả 404.
+// Mở lại: trả về [{ params: { lang: 'vi' } }, { params: { lang: 'en' } }] và thêm 'about' lại ở Header, Footer, sitemap, pageOrder.
 export function getStaticPaths() {
-  return [{ params: { lang: 'vi' } }, { params: { lang: 'en' } }];
+  return [];
 }
 
 const lang = Astro.params.lang as Lang;

@@ -18,7 +18,8 @@ export const routes: Record<PageKey, string> = {
 };
 
 // Thứ tự trang cho hiệu ứng "cuộn tiếp để sang trang sau" (Express đứng ngoài chuỗi này)
-export const pageOrder: PageKey[] = ['home', 'services', 'pricing', 'work', 'about', 'contact'];
+// Trang Giới thiệu (about) đang ẩn từ 17/12/2026: không dựng, không có link, không vào sitemap
+export const pageOrder: PageKey[] = ['home', 'services', 'pricing', 'work', 'contact'];
 export function nextPage(page: PageKey): PageKey {
   return pageOrder[(pageOrder.indexOf(page) + 1) % pageOrder.length];
 }
