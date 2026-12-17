@@ -496,7 +496,7 @@ const vi = {
       {
         id: 'starter',
         name: 'Starter',
-        for: 'Cho doanh nghiệp nhỏ, một web, vài dịch vụ.',
+        for: 'Cho doanh nghiệp nhỏ mới bắt đầu, vài dịch vụ.',
         monthly: '$99',
         monthlyUnit: '/tháng',
         monthlyNote: '',
@@ -1115,7 +1115,7 @@ const en: typeof vi = {
       {
         id: 'starter',
         name: 'Starter',
-        for: 'For a small business with one site and a few services.',
+        for: 'For a small business starting out, with a few services.',
         monthly: '$99',
         monthlyUnit: '/month',
         monthlyNote: '',
