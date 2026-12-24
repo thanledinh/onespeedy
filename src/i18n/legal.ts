@@ -65,7 +65,7 @@ const en: Record<LegalDoc, Doc> & { labels: Record<string, string> } = {
       {
         h: '4. Free trial',
         p: [
-          'New accounts get a 14-day free trial of the Starter plan. No card is needed for the trial. When the trial ends, scheduled checks stop until you choose a paid plan. You are never charged automatically at the end of a free trial unless you have entered payment details and chosen a plan.',
+          'New accounts get a 7-day free trial with the main features (some features are on paid plans only). No card is needed for the trial. When the trial ends, scheduled checks stop until you choose a paid plan. You are never charged automatically at the end of a free trial unless you have entered payment details and chosen a plan.',
         ],
       },
       {
@@ -207,7 +207,7 @@ const en: Record<LegalDoc, Doc> & { labels: Record<string, string> } = {
   refund: {
     title: 'Refund Policy — OneSpeedy',
     description: 'When and how you can get a refund for an SEO Ops subscription.',
-    lead: 'We want you to pay only for SEO Ops if it is useful to you. That is why every account starts with a 14-day free trial, and paid plans have a 14-day money-back guarantee.',
+    lead: 'We want you to pay only for SEO Ops if it is useful to you. That is why every account starts with a 7-day free trial, and paid plans have a 14-day money-back guarantee.',
     sections: [
       {
         h: '1. 14-day money-back guarantee',
@@ -259,7 +259,7 @@ const vi: typeof en = {
       { h: '1. Chúng tôi là ai', p: [`OneSpeedy là tên kinh doanh của {owner}, cá nhân kinh doanh tại ${legalEntity.country.vi}. OneSpeedy vận hành ${legalEntity.site} và ứng dụng SEO Ops tại ${legalEntity.app}.`, `Liên hệ: ${E}.`] },
       { h: '2. Dịch vụ', p: ['SEO Ops là phần mềm theo dõi hiệu quả tìm kiếm của website: quét trang công khai, đọc số Search Console khi bạn cấp quyền, đo thứ hạng từ khoá và đối thủ bạn thêm, đo tốc độ, xem AI tìm kiếm nhắc tới bạn ra sao, và gợi ý việc nên làm.', 'SEO Ops không tự sửa web của bạn; việc làm hay không do bạn quyết. Chúng tôi không bảo đảm thứ hạng, lượt truy cập hay doanh thu.', 'Mỗi gói gồm gì được ghi ở trang Bảng giá và trong ứng dụng.'] },
       { h: '3. Thanh toán qua Paddle', p: ['Đơn hàng được xử lý bởi đại lý bán hàng trực tuyến Paddle.com. Paddle.com là bên bán chính thức (Merchant of Record) cho mọi đơn hàng, lo phần hỗ trợ thanh toán và hoàn tiền.', 'Giá tính bằng đô la Mỹ. Thuế (VAT, thuế bán hàng) do Paddle tính và thu khi thanh toán, nếu có.'] },
-      { h: '4. Dùng thử', p: ['Tài khoản mới được dùng thử gói Starter 14 ngày, không cần thẻ. Hết hạn dùng thử, các việc tự chạy dừng cho tới khi bạn chọn gói trả tiền. Không bao giờ tự trừ tiền khi hết dùng thử nếu bạn chưa nhập thông tin thanh toán và chọn gói.'] },
+      { h: '4. Dùng thử', p: ['Tài khoản mới được dùng thử 7 ngày với các tính năng chính (một số tính năng chỉ có ở gói trả phí), không cần thẻ. Hết hạn dùng thử, các việc tự chạy dừng cho tới khi bạn chọn gói trả tiền. Không bao giờ tự trừ tiền khi hết dùng thử nếu bạn chưa nhập thông tin thanh toán và chọn gói.'] },
       { h: '5. Gói trả tiền, gia hạn, huỷ', p: ['Gói trả trước theo tháng hoặc theo năm, tự gia hạn cuối mỗi kỳ cho tới khi bạn huỷ.', 'Bạn huỷ lúc nào cũng được: qua đường link trong thư biên nhận, qua Paddle, hoặc email billing@onespeedy.com. Huỷ rồi thì gói vẫn dùng tới hết kỳ đã trả và không gia hạn nữa.', 'Đổi gói lên hoặc xuống: Paddle tính phần chênh lệch.', 'Nếu đổi giá, giá mới chỉ áp dụng từ kỳ gia hạn sau, và chúng tôi báo qua email trước ít nhất 14 ngày.', 'Hoàn tiền: xem Chính sách hoàn tiền.'] },
       { h: '6. Tài khoản', p: ['Thông tin đăng ký phải đúng, mật khẩu tự giữ kín. Người đăng ký là quản trị của công ty, mời thêm người với vai quản trị, duyệt hoặc chỉ xem. Việc làm bằng tài khoản của bạn là trách nhiệm của bạn.', 'Bạn phải từ 18 tuổi và dùng SEO Ops cho mục đích kinh doanh.'] },
       { h: '7. Không được', p: ['Chỉ thêm web của bạn hoặc web bạn được phép theo dõi. Không được:', '- dùng SEO Ops để tấn công, làm quá tải hay đột nhập hệ thống khác;', '- lách giới hạn gói, đưa tài khoản cho người ngoài công ty, dò dữ liệu của khách khác;', '- nhập nội dung trái pháp luật;', '- bán lại SEO Ops khi chưa được đồng ý bằng văn bản.', 'Web đối thủ chỉ được đọc trang công khai, chậm, theo robots.txt.', 'Vi phạm thì chúng tôi tạm khoá hoặc đóng tài khoản, báo qua email trừ khi vi phạm nghiêm trọng.'] },
@@ -289,7 +289,7 @@ const vi: typeof en = {
   refund: {
     title: 'Chính sách hoàn tiền — OneSpeedy',
     description: 'Khi nào và cách nào được hoàn tiền gói SEO Ops.',
-    lead: 'Mỗi tài khoản được dùng thử miễn phí 14 ngày, và gói trả tiền được hoàn tiền trong 14 ngày. Nếu bản tiếng Việt và bản tiếng Anh khác nhau, bản tiếng Anh được dùng.',
+    lead: 'Mỗi tài khoản được dùng thử miễn phí 7 ngày, và gói trả tiền được hoàn tiền trong 14 ngày. Nếu bản tiếng Việt và bản tiếng Anh khác nhau, bản tiếng Anh được dùng.',
     sections: [
       { h: '1. Hoàn tiền trong 14 ngày', p: ['Không hài lòng thì xin hoàn tiền trong 14 ngày kể từ lần trả tiền đầu tiên cho một gói: hoàn đủ, không cần lý do. Áp dụng cho cả gói tháng và gói năm.'] },
       { h: '2. Sau 14 ngày', p: ['Bạn huỷ lúc nào cũng được; gói dùng tới hết kỳ đã trả và không gia hạn. Không hoàn phần chưa dùng của kỳ, trừ khi:', '- bị trừ tiền nhầm (trừ hai lần, gia hạn sau khi đã huỷ);', '- SEO Ops ngừng hoạt động lâu do lỗi của chúng tôi;', '- chúng tôi bỏ một tính năng quan trọng của gói (hoàn theo tỷ lệ);', '- luật bảo vệ người tiêu dùng nơi bạn sống cho bạn quyền hoàn tiền.'] },
