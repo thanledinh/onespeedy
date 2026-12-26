@@ -5,7 +5,7 @@ import type { Lang } from './ui';
 export const legalEntity = {
   brand: 'OneSpeedy',
   // Họ tên thật của người đứng tên kinh doanh (hộ cá thể). Paddle cần tên này khớp với tài khoản Paddle.
-  owner: 'Lê Hồ Mỹ Trâm',
+  owner: 'Huỳnh Thị Yến Nhi',
   country: { en: 'Vietnam', vi: 'Việt Nam' },
   email: 'support@onespeedy.com',
   billing: 'billing@onespeedy.com',
@@ -13,7 +13,7 @@ export const legalEntity = {
   app: 'https://seo.onespeedy.com',
 };
 
-export const LEGAL_UPDATED = '2026-11-17';
+export const LEGAL_UPDATED = '2026-12-26';
 
 export type LegalDoc = 'terms' | 'privacy' | 'refund';
 export const legalDocs: LegalDoc[] = ['terms', 'privacy', 'refund'];
